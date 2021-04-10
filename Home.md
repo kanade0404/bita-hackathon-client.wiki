@@ -1,7 +1,7 @@
 # 機能
 ## must  
 ### ログイン/ログアウト （Google or email/password）  
-Google OAuth
+Google OAuth  
 /auth/google GET  
 /logout POST  
 
