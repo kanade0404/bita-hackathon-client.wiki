@@ -17,10 +17,25 @@ Google Map APIの情報をAPIに送る
 APIでは存在チェックをして重複が発生しないようにする  
 位置情報含む  
 /api/store POST  
+```typescript
+type StoreRequest = {
+  lat: number
+  lon: number
+  name: string
+  address?: string
+}
+```
 /api/store GET  
 /api/store/:id GET  
 ### レビュー登録/取得
-/api/review POST  
+/api/review POST 
+```typescript
+type ReviewRequest = {
+  user_id: string
+  store_id: string
+  content: string
+}
+``` 
 /api/review/store/:id GET  
 ~~/review/user/:id GET~~  
 store_id  
