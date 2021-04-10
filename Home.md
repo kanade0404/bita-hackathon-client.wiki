@@ -29,6 +29,17 @@ type StoreRequest = {
 /api/store/:id GET  
 ### レビュー登録/取得
 /api/review?store_id=<店舗ID> GET
+```typescript
+type Response = {
+  data: Review[]
+}
+type Review = {
+  id: string
+  content: string
+  store: Store
+  user: User
+}
+```
 店舗IDはすでにフロントに返している想定です  
 /api/review POST 
 ```typescript
