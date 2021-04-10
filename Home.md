@@ -2,12 +2,12 @@
 ## must  
 ### ログイン/ログアウト （Google or email/password）  
 Google OAuth
-/login POST  
-/logout POST  
+/auth/google GET  
+/logout POST（まだ）  
 
 ### ユーザー情報取得
-/user GET  
-/user/:id GET  
+/api/user GET  
+/api/user/:id GET  
 
 ~~### 店舗位置情報登録(g map api)~~  
 ~~Google Map API~~
@@ -16,12 +16,12 @@ Google OAuth
 Google Map APIの情報をAPIに送る  
 APIでは存在チェックをして重複が発生しないようにする  
 位置情報含む  
-/store POST  
-/store GET  
-/store/:id GET  
+/api/store POST  
+/api/store GET  
+/api/store/:id GET  
 ### レビュー登録/取得
-/review POST  
-/review/store/:id GET  
+/api/review POST  
+/api/review/store/:id GET  
 ~~/review/user/:id GET~~  
 store_id  
 user_id  
