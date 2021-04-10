@@ -40,8 +40,22 @@ type ReviewRequest = {
 ~~/review/user/:id GET~~  
 store_id  
 user_id  
-~~### 周辺飲食店店舗取得~~
-~~- 自分の現在地の周辺店舗情報の取得~~
+### 周辺飲食店店舗取得
+- 自分の現在地の周辺店舗情報の取得
+/api/nearby?lat=<緯度>&lon=<経度> GET
+```typescript
+type Response = {
+  data: Restaurant[]
+}
+type Restaurant = {
+  lat: number
+  lon: number
+  phone_number: 050-5486-2829
+  name: "ロマーノ 五反田"
+  rating: 4
+  address: "品川区西五反田１丁目５−１"
+}
+```
 
 --- 
 
