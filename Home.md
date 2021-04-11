@@ -5,6 +5,9 @@ Google OAuth
 /auth/google GET  
 /logout GET  
 
+### ログイン情報取得
+/api/me GET
+
 ### ユーザー情報取得
 /api/user GET  
 /api/user/:id GET  
