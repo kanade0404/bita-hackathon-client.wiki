@@ -5,12 +5,28 @@ Google OAuth
 /auth/google GET  
 /logout GET  
 
-### ログイン情報取得
-/api/me GET
-
 ### ユーザー情報取得
 /api/user GET  
 /api/user/:id GET  
+
+### ユーザー情報更新
+/api/user POST
+```typescript
+type Request = {
+  id: string
+  name: string
+  description: string
+  tags: string
+  picture: string
+}
+type Response = {
+  id: string
+  name: string
+  email: string
+  picture: string
+  tags: string[]
+}
+```
 
 ~~### 店舗位置情報登録(g map api)~~  
 ~~Google Map API~~
