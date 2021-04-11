@@ -25,6 +25,7 @@ type Response = {
   email: string
   picture: string
   tags: string[]
+  description: string
 }
 ```
 
@@ -38,10 +39,9 @@ APIでは存在チェックをして重複が発生しないようにする
 /api/store POST  
 ```typescript
 type StoreRequest = {
-  lat: number
-  lon: number
+  latitude: number
+  longitude: number
   name: string
-  address?: string
 }
 ```
 /api/store GET  
@@ -74,14 +74,14 @@ store_id
 user_id  
 ### 周辺飲食店店舗取得
 - 自分の現在地の周辺店舗情報の取得
-/api/nearby?lat=<緯度>&lon=<経度> GET
+/api/nearby?latitude=<緯度>&longitude=<経度> GET
 ```typescript
 type Response = {
   data: Restaurant[]
 }
 type Restaurant = {
-  lat: number
-  lon: number
+  latitude: number
+  longitude: number
   phone_number: 050-5486-2829
   name: "ロマーノ 五反田"
   rating: 4
