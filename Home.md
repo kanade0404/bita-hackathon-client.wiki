@@ -16,7 +16,7 @@ type Request = {
   id: string
   name: string
   description: string
-  tags: string
+  tags: string[]
   picture: string
 }
 type Response = {
