@@ -3,7 +3,7 @@
 ### ログイン/ログアウト （Google or email/password）  
 Google OAuth  
 /auth/google GET  
-/logout POST  
+/logout GET  
 
 ### ユーザー情報取得
 /api/user GET  
